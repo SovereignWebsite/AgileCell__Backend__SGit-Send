@@ -1,0 +1,13 @@
+Send's server, moved from the-cyber-boardroom/SGraph-AI__App__Send
+
+The code under this folder (sgraph_ai_app_send/ and tests/) is copied from
+https://github.com/the-cyber-boardroom/SGraph-AI__App__Send at commit 522192c (dev, version v0.34.6),
+licensed under the Apache License, Version 2.0 (LICENSE in this folder). Copyright remains with its authors.
+
+Changes made in the move (Issues__Send #287, first step):
+- Only Send's 24 addresses and the files they need were copied; the vault routes and services were left out.
+- sgraph_ai_app_send/lambda__user/fast_api/Fast_API__SGraph__App__Send__User.py: lines registering and creating the
+  vault routes and services removed, and the vault tags removed from the MCP mount. Nothing added.
+- tests/unit/lambda__user/fast_api/test_Fast_API__SGraph__App__Send__User.py: the vault paths removed from the expected list.
+- tests/unit/lambda__user/fast_api/test_MCP__Mount__User.py: asserts that there is no vault tool, where it asserted one.
+- New: conftest.py, tests/unit/test_the_24_addresses.py, tools/compare_with_older.py, README.md, requirements.txt, this file.

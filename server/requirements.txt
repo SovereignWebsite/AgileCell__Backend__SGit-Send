@@ -1,0 +1,10 @@
+# Send's server: what sgraph_ai_app_send at 522192c needs to run and to be tested (from its pyproject.toml).
+osbot-utils
+osbot-fast-api-serverless
+osbot-aws
+mgraph-ai-service-cache
+mgraph-ai-service-cache-client
+fastapi-mcp
+mcp<2
+issues-fs-cli
+pytest
